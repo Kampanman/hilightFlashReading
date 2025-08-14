@@ -240,6 +240,7 @@ const App = () => {
           <option value="500">切替間隔: 0.5秒</option>
           <option value="300">切替間隔: 0.3秒</option>
           <option value="200">切替間隔: 0.2秒</option>
+          <option value="150">切替間隔: 0.15秒</option>
         </select>
         <select onChange={handleModeChange} value={mode} disabled={isPlaying}>
           <option value="yellow">モード: イエローハイライト</option>
